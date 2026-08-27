@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Doruk AI</string>
+    <string name="new_chat">Yeni Sohbet</string>
+    <string name="settings">Ayarlar</string>
+    <string name="send">Gönder</string>
+    <string name="listening">Dinliyor...</string>
+    <string name="thinking">Düşünüyor...</string>
+    <string name="speaking">Konuşuyor...</string>
+</resources>

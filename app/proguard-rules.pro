@@ -1,0 +1,4 @@
+-keep class com.doruk.ai.** { *; }
+-keep class com.google.ai.client.generativeai.** { *; }
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
